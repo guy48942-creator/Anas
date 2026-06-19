@@ -1,0 +1,6 @@
+{
+  "name": "المحاسب الشامل برو",
+  "description": "نظام محاسبي وإدارة مبيعات متقدم يعمل بالكامل بدون إنترنت مع مزامنة سحابية ونظام دعم اتخاذ القرار بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
